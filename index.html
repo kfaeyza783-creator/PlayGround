@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#0b1214" />
+    <meta name="description" content="A first-person survival horror game in a frozen, abandoned city." />
+    <title>WHITEOUT — The Last Signal</title>
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="hud" class="hud hidden">
+      <div class="topline"><div class="brand"><span class="brand-mark">W</span><span>WHITEOUT <small>FIELD OPERATIONS</small></span></div><div class="top-status"><span class="live-dot"></span> SIGNAL LOST <i>•</i> NIGHT 03</div></div>
+      <div class="objective"><span class="eyebrow">PRIMARY OBJECTIVE</span><strong id="objective-title">Recover the signal cores</strong><div class="objective-row"><span class="core-icon">◈</span><span id="core-count">SIGNAL CORES <b>00 / 05</b></span><span class="objective-line"></span><span id="distance">— m</span></div></div>
+      <div class="bottom-left"><div class="compass"><span>N</span><i></i><span id="heading">000°</span></div><div class="coordinates">BLACK PINE DISTRICT <span>•</span> −18°C</div></div>
+      <div class="bottom-right"><div class="battery"><span class="eyebrow">FLASHLIGHT</span><span id="battery-bars">▰ ▰ ▰ ▰ ▰ ▰ ▰ ▰</span><b id="battery-text">100%</b></div><div class="survival-label"><span class="live-dot"></span> YOU ARE NOT ALONE</div></div>
+      <div id="toast" class="toast"></div><div id="interact-hint" class="interact-hint">[ E ] &nbsp; RECOVER SIGNAL CORE</div>
+      <div class="crosshair"><i></i><i></i></div>
+      <div id="mobile-controls" class="mobile-controls"><div class="move-pad"><button data-key="KeyW">▲</button><div><button data-key="KeyA">◀</button><button data-key="KeyS">▼</button><button data-key="KeyD">▶</button></div></div><button id="look-hint" class="look-hint">DRAG TO LOOK</button><button id="mobile-interact" class="mobile-interact">E&nbsp; INTERACT</button><button id="mobile-flash" class="mobile-flash">◉</button></div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="grain"></div><div class="menu-content"><div class="menu-kicker"><span class="live-dot"></span> NORTH CASCADES · 02:17 AM · −18°C</div><div class="title-lockup"><div class="title-small">A SURVIVAL HORROR EXPERIENCE</div><h1>WHITE<span>OUT</span></h1><div class="title-rule"><span></span><i>THE LAST SIGNAL</i><span></span></div></div><p class="story">The evacuation never came. Five emergency signal cores are scattered through the dead city. Find them. Get back to the tower. And whatever you hear in the storm—<em>don't follow it.</em></p><div class="briefing"><div><span class="brief-icon">◈</span><span><b>RECOVER</b><small>5 signal cores</small></span></div><div><span class="brief-icon">⌁</span><span><b>STAY QUIET</b><small>It hunts by sound</small></span></div><div><span class="brief-icon">⌖</span><span><b>RETURN</b><small>Radio tower, south</small></span></div></div><button id="start-button" class="start-button"><span>ENTER THE WHITEOUT</span><i>→</i></button><div class="controls-note"><span>W A S D</span> MOVE <span>SHIFT</span> SPRINT <span>F</span> FLASHLIGHT <span>E</span> INTERACT <span>ESC</span> PAUSE</div></div><div class="version">FIELD MANUAL 01.03 <span>•</span> NO BACKUP INBOUND</div></div>
+    <div id="pause" class="overlay pause hidden"><div class="pause-card"><span class="eyebrow">FIELD OPERATIONS</span><h2>PAUSED</h2><p>The storm is still moving.</p><button id="resume-button" class="start-button"><span>RETURN TO THE FIELD</span><i>→</i></button><div class="controls-note"><span>ESC</span> RESUME <span>F</span> FLASHLIGHT <span>E</span> INTERACT</div></div></div>
+    <div id="ending" class="overlay hidden"><div class="pause-card"><span class="eyebrow" id="ending-kicker">FIELD OPERATIONS</span><h2 id="ending-title">SIGNAL RESTORED</h2><p id="ending-copy">You made it back.</p><button id="restart-button" class="start-button"><span>PLAY AGAIN</span><i>↻</i></button></div></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
